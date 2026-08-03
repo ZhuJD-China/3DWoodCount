@@ -1,0 +1,49 @@
+# Build outputs
+/build/
+/cmake-build-*/
+/install/
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/compile_commands.json
+/Makefile
+
+# Python environments and caches
+/.venv/
+/.conda/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Runtime state and generated results
+/data/
+/result/
+/tasks/
+/logs/
+/crash_record/
+/config.yaml
+/conf.all
+/input_points.json
+/points.json
+/points.yaml
+/color.png
+/colorGroup.png
+/colorMerge.png
+/output*.jpg
+/output*.json
+
+# Demo-generated intermediates
+/examples/sample_data/**/[0-9][0-9]/
+/examples/sample_data/**/T.xml
+/examples/sample_data/**/output*
+
+# Editor / OS noise
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+._*
+*.swp
+*.swo
+*~

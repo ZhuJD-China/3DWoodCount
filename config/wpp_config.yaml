@@ -1,0 +1,32 @@
+%YAML:1.0
+---
+
+serveraddr: "tcp://127.0.0.1:1883"
+serverclientid: "wpp_gx"
+debug: 1
+branch:  0
+# API params
+width: 4024
+height: 3036
+dw: 1006
+dh: 759
+minD: 0.3
+maxD: 2.0
+minMatch: 50
+minFit: 50
+chessw: 22
+chessh: 17
+squre: 0.04
+calibThresh: 0.005
+
+# useless for wpps
+lableme: 1
+woodconf: 0.8
+json_img: 0
+unet_g: 255
+unet_r: 0
+unet_b: 0
+unet_thickness: 2
+gen_depth_img: 1
+min_depth: 0.2
+max_depth: 4.5

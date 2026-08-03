@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<camK type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    3.3000762846251773e+03 0. 1.9781846215000342e+03 0.
+    3.3017333991585701e+03 1.5450479590835923e+03 0. 0. 1.</data></camK>
+<camD type_id="opencv-matrix">
+  <rows>1</rows>
+  <cols>5</cols>
+  <dt>d</dt>
+  <data>
+    -7.4133980340938627e-02 1.5980913505083760e-01
+    1.7265364109283449e-04 2.4701874559043130e-04
+    -1.2119055055978595e-01</data></camD>
+</opencv_storage>
